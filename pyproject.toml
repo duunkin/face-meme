@@ -1,0 +1,23 @@
+[project]
+name = "face-meme-app"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+authors = [
+    { name = "Duunkin", email = "qawn.nguyn@gmail.com" }
+]
+requires-python = ">=3.12"
+dependencies = [
+    "joblib>=1.6.0",
+    "mediapipe<0.10.20",
+    "numpy>=2.5.5",
+    "opencv-python>=5.1.0.95",
+    "scikit-learn>=1.9.1",
+]
+
+[project.scripts]
+face-meme-app = "face_meme_app:main"
+
+[build-system]
+requires = ["uv_build>=0.13.10,<0.14.0"]
+build-backend = "uv_build"
